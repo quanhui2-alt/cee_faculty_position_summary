@@ -1,0 +1,4 @@
+interface:
+  display_name: "CEE Faculty Search"
+  short_description: "Verify CEE openings and build interview-ready dossiers"
+  default_prompt: "Use $cee-faculty-search to evaluate this official faculty posting and prepare a position dossier."
